@@ -1,0 +1,7 @@
+<resources>
+    <color name="ikon_arka">#1F7A4D</color>
+    <style name="Theme.IlacVakti" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:statusBarColor">#14532D</item>
+    </style>
+</resources>
